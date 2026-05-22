@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MinPanda Food - Order Tracking</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="top-nav">
+            <button class="back-btn"><i class="fa-solid fa-chevron-left"></i></button>
+            <h1 class="brand-title">MinPanda Food</h1>
+            <div class="brand-icon">
+                <i class="fa-solid fa-panda-bear"></i> 🐼
+            </div>
+        </header>
+
+        <section class="order-header">
+            <div class="order-info">
+                <h2>Order Status</h2>
+                <p>Order ID: #MP20250518-00123</p>
+            </div>
+            <div class="status-badge" id="top-status-badge">
+                <i class="fa-regular fa-clock"></i> <span id="top-status-text">In Processing</span>
+            </div>
+        </section>
+
+        <section class="banner-card" id="banner-card">
+            <div class="banner-illustration" id="banner-image-container">
+                <div class="chef-panda">👨‍🍳🐼</div>
+            </div>
+            <div class="banner-content" id="banner-content">
+                <h3>Your order is <br><span class="highlight-text" id="banner-highlight">in making</span></h3>
+                <p id="banner-desc">Our chef is preparing your food with love. Please wait while we make it perfect!</p>
+                <div class="delivered-time-box" id="delivered-time-box" style="display: none;">
+                    <i class="fa-regular fa-clock"></i> Delivered at<br>
+                    <strong>1:20 PM</strong>
+                </div>
+            </div>
+        </section>
+
+        <section class="progress-tracker">
+            <div class="progress-line-background"></div>
+            <div class="progress-line-fill" id="progress-fill"></div>
+            
+            <div class="progress-steps">
+                <div class="step active" data-step="0">
+                    <div class="step-icon"><i class="fa-solid fa-check"></i></div>
+                    <div class="step-label">Order Placed</div>
+                    <div class="step-time">12:30 PM</div>
+                </div>
+                <div class="step active" data-step="1">
+                    <div class="step-icon"><i class="fa-solid fa-fire-burner"></i></div>
+                    <div class="step-label">In Making</div>
+                    <div class="step-time">12:35 PM</div>
+                </div>
+                <div class="step" data-step="2">
+                    <div class="step-icon"><i class="fa-solid fa-motorcycle"></i></div>
+                    <div class="step-label">On The Way</div>
+                    <div class="step-time">1:15 PM</div>
+                </div>
+                <div class="step" data-step="3">
+                    <div class="step-icon"><i class="fa-solid fa-box"></i></div>
+                    <div class="step-label">Delivered</div>
+                    <div class="step-time">1:20 PM</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="order-details-card">
+            <h3>Order Details</h3>
+            
+            <div class="item-row line-bottom">
+                <div class="item-img">
+                    🍛
+                </div>
+                <div class="item-info">
+                    <h4>Nasi Ayam</h4>
+                    <span class="qty">1x</span>
+                </div>
+            </div>
+
+            <div class="item-row">
+                <div class="item-icon">
+                    <i class="fa-regular fa-user"></i>
+                </div>
+                <div class="item-info">
+                    <span class="label-sm">Receiver</span>
+                    <h4>Cyg bb</h4>
+                </div>
+            </div>
+        </section>
+
+        <section class="help-card">
+            <div class="help-icon">🐼🎧</div>
+            <div class="help-text">
+                <h4>Need help?</h4>
+                <p>Contact our support team</p>
+            </div>
+            <div class="help-arrow">
+                <i class="fa-solid fa-chevron-right"></i>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
